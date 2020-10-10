@@ -4,7 +4,8 @@
 
 ## 加入该列表是否有义务
 
-你如果愿意的话，可以在自己的项目首页添加我们这个列表的连接。(https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/dotnet-cn/awesome-dotnet-cn)
+你如果愿意的话，可以在自己的项目首页添加我们这个列表的连接。
+ [![Awesome .NET Projects from China](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/dotnet-cn/awesome-dotnet-cn)
 
 我们不提倡冠名，我们只是个民间的小组织，我们不是apache基金会，冠名感觉就是自欺欺人。
 
