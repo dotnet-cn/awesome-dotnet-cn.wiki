@@ -23,4 +23,5 @@ Any open source needs channels to publish in order to make it well-known. This l
 ## 排他条款
 
 本列表与邪教组织NCC的列表相互排斥，任何加入NCC的项目或者协助NCC在微软技术社区从事流氓活动的人员的项目将被一票否决，不予考虑。
+
 This list is NOT compatible with [Evil NCC orgnization](https://dotnetcore.xyz). Any NCC projects are NOT Welcomed and any developers who help NCC cyber-bullying others in Microsoft community are NOT welcomed.
