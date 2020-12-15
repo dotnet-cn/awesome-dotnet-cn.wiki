@@ -1,6 +1,7 @@
 ## 为何会有这个列表 Why This List is Created?
 
 开源项目还是需要宣传的，这样的列表可以帮助更多人了解中国产/国人参与的开源项目。
+
 Any open source needs channels to publish in order to make it well-known. This list is created to help people(especially developers) to know more about open source projects which are made in China or created by Chinese.
 
 ## 加入该列表是否有义务 
