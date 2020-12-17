@@ -20,9 +20,3 @@ Any open source needs channels to publish in order to make it well-known. This l
 另外ORM和快速开发库虽然可以提交，但不太提倡，大部分公司还是会选择主流ORM，如EF或Dapper；快速开发库么，哎，不评论，你们懂的。
 
 任何人均可以以PR方式更新列表，是否Merge取决于项目筛选委员会的投票，投票将以comment方式进行。
-
-## 排他条款
-
-本列表与[邪教组织NCC](https://dotnetcore.xyz)的列表相互排斥，任何加入NCC的项目或者协助NCC在微软技术社区从事流氓活动的人员的项目将被一票否决，不予考虑。
-
-This list is NOT compatible with [Evil NCC orgnization](https://dotnetcore.xyz). Any NCC projects are NOT Welcomed and any developers who help NCC cyber-bullying others in Microsoft community are NOT welcomed.
